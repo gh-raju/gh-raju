@@ -25,7 +25,7 @@ flowchart LR
 
 ### Flagship project: Covenant
 
-[Covenant](https://github.com/gh-raju/opensource-ai-engineering-contributions) proves, on every
+[Covenant](https://github.com/gh-raju/covenant) proves, on every
 CI run, that an agent stays in-policy (no PII leaks, no forbidden actions, injection-resistant,
 within cost and latency budgets) and within the identity and permissions it was granted (least
 privilege, no scope escalation). It evaluates the agent's full trajectory against declarative
